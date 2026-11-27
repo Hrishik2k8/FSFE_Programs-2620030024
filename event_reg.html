@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Event Registration</title>
+		<style>
+			.container {
+				border: 2px solid darkgray;
+				width: 320px;
+				margin: 50px auto;
+				padding: 25px;
+				border-radius: 8px;
+				font-family: Arial, sans-serif;
+			}
+			h1 {
+				text-align: center;
+				margin-top: 0;
+			}
+			button {
+				background-color: #007BFF;
+				color: white;
+				border: none;
+				padding: 10px 20px;
+				border-radius: 4px;
+				width: 100%;
+				font-size: 16px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<h1><b>Event Registration</b></h1>
+			<form>
+				Name: <input type="text" name="g1" autofocus><br><br>
+				Gender:<br>
+				<input type="radio" name="g2"> Male<br>
+				<input type="radio" name="g2"> Female<br><br>
+				Select Event: 
+				<select name="g3" required>
+					<option value="">Choose Event</option>
+					<option>Tech fest</option>
+					<option>Traditional day</option>
+				</select><br><br>
+				<button type="submit">Register</button>
+			</form>
+		</div>
+	</body>
+</html>
