@@ -1,0 +1,17 @@
+<body>
+    <script>
+        function add(a,b){
+            var c = a+b;
+            return c;
+        } 
+        let p = Number(prompt("Enter the first value"));
+        let q = Nummber(prompt("Enter the second value"));
+        document.write("Normal function sum of "+ p + " and "+q+ " is "+ add(p,q)+ "<br><br>");
+        const add1 = (p,q) => p+q;
+        document.write("Arrow function sum of " +p+ " and "+ q+ " is "+ add1(p,q) + "<br><br>");
+        const add2= () => "hello"; 
+        document.write("Arrow Function without parameters "+ add2() +"<br><br>" );
+        const add3 = (x) => x*x;
+        document.write("Arrow Function with one parameter value" + p +" value " );
+    </script>
+</body>
